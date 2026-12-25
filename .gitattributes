@@ -1,0 +1,4 @@
+tracks/* -text
+library.json text eol=lf
+list_v2.json text eol=lf
+TRACKS.md text eol=lf
